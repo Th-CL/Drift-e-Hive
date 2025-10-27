@@ -1,0 +1,12 @@
+targets:
+  $default:
+    builders:
+      hive_generator|hive_generator:
+        options:
+          build_extensions: {".dart": [".g.dart"]}
+        generate_for:
+          include:
+            - lib/products/model/product.dart
+          exclude:
+            - lib/listins/data/database.dart
+            - lib/**/*.g.dart
